@@ -2,7 +2,7 @@
 Refer to each bot's documentation.
 
 ## Can I have a transaction record?
-[Yes.](http://discoin-austinhuang.rhcloud.com/record) You can view all transactions made through Discoin in the current calendar month.
+[Yes.](http://discoin-austinhuang.rhcloud.com/record) You can view all transactions made through Discoin in the current calendar month. For transaction records before the current month (We clean up the storage and upload old transaction records to Pastebin), contact austinhuang#1076.
 
 ## Why is there transaction limits?
 While some bots have interesting features, they are vulnerable once the "challenge" in it has disappeared: For example, if you are playing RPG on a bot, one of your goals would be earning money to improve yourself. Discoin is supposed to be a tool helping you to reach that goal, not *a hack reaching the goal directly for you*. Without transaction limit, you will lose the power to continuing playing RPG on the bot.
@@ -19,6 +19,6 @@ It's how much all users can exchange from any other currency to a specific curre
 We decline the transaction by sending a `[Declined]` message back to the bot.
 
 ## I did not receive my payment!
-1. Check [the Transaction Record]. If it says "Unprocessed" on "Reception Date", the receiving bot hasn't pick up its unprocessed transactions yet - By standard, bots should pick up its transactions on a 5-minute interval - so just wait patiently.
+1. Check [the Transaction Record](http://discoin-austinhuang.rhcloud.com/record). If it says "Unprocessed" on "Reception Date", the receiving bot hasn't pick up its unprocessed transactions yet - By standard, bots should pick up its transactions on a 5-minute interval - so just wait patiently.
 2. If it has been more than 5 minutes and the status remains "Unprocessed", contact the developer(s) of the receiving bot. Alternatively, type other commands of the bot to ensure it is working correctly.
 3. If a timestamp is present on "Reception Date", please go to [our support server](https://discord.gg/t9kUMsv) and submit a dispute.
