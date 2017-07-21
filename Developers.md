@@ -1,7 +1,5 @@
-# Dev reference
-
 ## Participating
-If your bot has a global currency (Not guild-specific currency, as they are hard to control) and has at least 50 servers, you can apply.
+If your bot has a global currency (Not guild-specific currency, as they are hard to control) and has joined at least 50 servers, you can apply.
 
 We will value your currency based on methods to earn/use it. Then we'll discuss an exchange rate and issue the token for API use.
 
