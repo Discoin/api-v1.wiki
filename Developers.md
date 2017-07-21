@@ -17,7 +17,8 @@ Let's say a user wants to exchange A bot currency to B bot currency.
 4. The user is notified by B bot indicates that the transaction has been finished.
 
 ## Obligation on participating developers
-Participating developers should not abuse their privilege of manipulating the currency, including but not limited to adding a high amount of currency to themselves and convert them into other currencies. Violators will be banned from this program.
+1. Participating developers should not abuse their privilege of manipulating the currency, including but not limited to adding a high amount of currency to themselves and convert them into other currencies. Violators will be banned from this program.
+2. When a user requests a transaction on your bot, your bot must send back the full callback content.
 
 ## API
 API source can be found in this repo.
