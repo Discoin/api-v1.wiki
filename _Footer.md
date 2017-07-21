@@ -1,0 +1,1 @@
+**Need Support?** Join [support server](https://discord.gg/t9kUMsv) or dial 0800-DISCOIN / (0800) 347-2646 on DiscordTel.
