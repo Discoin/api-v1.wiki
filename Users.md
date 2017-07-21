@@ -9,7 +9,7 @@ While some bots have interesting features, they are vulnerable once the "challen
 
 For this reason, we allow bot owners to implant transaction limits for their currencies. There are two types of limits:
 
-### Daily Per-User Limit (DPUL)
+### Daily per-User Limit (DUL)
 It's how much a user can exchange from any other currency to a specific currency in a day. By default, the limit is 5000. Your remaining limit is sent back to the bot when you submit a transaction.
 
 ### Daily Total Limit (DTL)
@@ -17,3 +17,8 @@ It's how much all users can exchange from any other currency to a specific curre
 
 ### What if I exceeded the limit?
 We decline the transaction by sending a `[Declined]` message back to the bot.
+
+## I did not receive my payment!
+1. Check [the Transaction Record]. If it says "Unprocessed" on "Reception Date", the receiving bot hasn't pick up its unprocessed transactions yet - By standard, bots should pick up its transactions on a 5-minute interval - so just wait patiently.
+2. If it has been more than 5 minutes and the status remains "Unprocessed", contact the developer(s) of the receiving bot. Alternatively, type other commands of the bot to ensure it is working correctly.
+3. If a timestamp is present on "Reception Date", please go to [our support server](https://discord.gg/t9kUMsv) and submit a dispute.
