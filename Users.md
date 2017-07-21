@@ -16,4 +16,4 @@ It's how much a user can exchange from any other currency to a specific currency
 It's how much all users can exchange from any other currency to a specific currency in a day. Currently, only DueUtil has a limit of 100,000 Discoins per day. The remaining limit is not sent back to the bot.
 
 ### What if I exceeded the limit?
-We decline the transaction by sending back a `[Declined]` message back to the bot.
+We decline the transaction by sending a `[Declined]` message back to the bot.
