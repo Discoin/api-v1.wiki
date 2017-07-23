@@ -1,6 +1,9 @@
 ## How can I exchange currency?
 Refer to each bot's documentation.
 
+## Can I spend Discoins?
+No. Discoin only exists during the transaction process and statistics: As a temporary currency, Discoin can only be converted from one currency to another; as a universal *unit* for calculating currency, it is only used for calculating exchange rates.
+
 ## Can I have a transaction record?
 [Yes.](http://discoin-austinhuang.rhcloud.com/record) You can view all transactions made through Discoin in the current calendar month. For transaction records before the current month (We clean up the storage and upload old transaction records to Pastebin), contact austinhuang#1076.
 
