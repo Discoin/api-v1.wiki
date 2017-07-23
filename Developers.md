@@ -47,3 +47,7 @@ GET http://discoin-austinhuang.rhcloud.com/transaction
 
 #### Result
 Either a JSON array of unprocessed transactions, or a plain text error starting with `[ERROR]`.
+
+## Example
+* [C#/Discord.NET](https://gist.github.com/Fires1/a3960f8df9293f222cebafe538d83ede) by Fires
+* [NodeJS/Discord.js](https://gist.github.com/austinhuang0131/4668a2cdba33ea9cbe2f807dad13d7a0) by austinhuang
