@@ -1,43 +1,111 @@
-## 0131 Bot Services Terms of Service and Privacy Policy
+Terms of Service ("Terms")  
+==========================
 
-### 1\. Terms
+Last updated: July 24, 2017
 
-By accessing the website at [http://discoin-austinhuang.rhcloud.com](http://discoin-austinhuang.rhcloud.com), you are agreeing to be bound by these terms of service, all applicable laws, and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this website are protected by applicable copyright and trademark law.
+Please read these Terms of Service ("Terms", "Terms of Service") carefully
+before using the http://discoin-austinhuang.rhcloud.com website (the
+"Service") operated by Discoin ("us", "we", or "our").
 
-### 2\. Use License
+Your access to and use of the Service is conditioned on your acceptance of and
+compliance with these Terms. These Terms apply to all visitors, users and
+others who access or use the Service.
 
-1.  Permission is granted to temporarily download one copy of the materials (information or software) on 0131 Bot Services' website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license, you may not:
-    1.  modify or copy the materials;
-    2.  use the materials for any commercial purpose, or for any public display (commercial or non-commercial);
-    3.  attempt to decompile or reverse engineer any software contained on 0131 Bot Services' website;
-    4.  remove any copyright or other proprietary notations from the materials; or
-    5.  transfer the materials to another person or "mirror" the materials on any other server.
-2.  This license shall automatically terminate if you violate any of these restrictions and may be terminated by 0131 Bot Services at any time. Upon terminating your viewing of these materials or upon the termination of this license, you must destroy any downloaded materials in your possession whether in electronic or printed format.
+By accessing or using the Service you agree to be bound by these Terms. If you
+disagree with any part of the terms then you may not access the Service. This
+Terms of Service is licensed by [TermsFeed Generator](https://termsfeed.com)
+to Discoin.
 
-### 3\. Disclaimer
+Accounts  
+--------
 
-1.  The materials on 0131 Bot Services' website are provided on an 'as is' basis. 0131 Bot Services makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
-2.  Further, 0131 Bot Services does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on its web site or otherwise relating to such materials or on any sites linked to this site.
+When you create an account with us, you must provide us information that is
+accurate, complete, and current at all times. Failure to do so constitutes a
+breach of the Terms, which may result in immediate termination of your account
+on our Service.
 
-### 4\. Limitations
+You are responsible for safeguarding the password that you use to access the
+Service and for any activities or actions under your password, whether your
+password is with our Service or a third-party service.
 
-In no event shall 0131 Bot Services or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on 0131 Bot Services's website, even if 0131 Bot Services or a 0131 Bot Services authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.
+You agree not to disclose your password to any third party. You must notify us
+immediately upon becoming aware of any breach of security or unauthorized use
+of your account.
 
-### 5\. Accuracy of materials
+Links To Other Web Sites  
+------------------------
 
-The materials appearing on 0131 Bot Services' web site could include technical, typographical, or photographic errors. 0131 Bot Services does not warrant that any of the materials on its web site are accurate, complete or current. 0131 Bot Services may make changes to the materials contained on its website at any time without notice. However, 0131 Bot Services does not make any commitment to update the materials.
+Our Service may contain links to third-party web sites or services that are
+not owned or controlled by Discoin.
 
-### 6\. Links
+Discoin has no control over, and assumes no responsibility for, the content,
+privacy policies, or practices of any third party web sites or services. You
+further acknowledge and agree that Discoin shall not be responsible or liable,
+directly or indirectly, for any damage or loss caused or alleged to be caused
+by or in connection with use of or reliance on any such content, goods or
+services available on or through any such web sites or services.
 
-0131 Bot Services has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by 0131 Bot Services of the site. Use of any such linked website is at the user's own risk.
+We strongly advise you to read the terms and conditions and privacy policies
+of any third-party web sites or services that you visit.
 
-### 7\. Modifications
+Termination  
+-----------
 
-0131 Bot Services may revise these terms of service for its website at any time without notice. By using this website you are agreeing to be bound by the then current version of these terms of service.
+We may terminate or suspend access to our Service immediately, without prior
+notice or liability, for any reason whatsoever, including without limitation
+if you breach the Terms.
 
-### 8\. Governing Law
+All provisions of the Terms which by their nature should survive termination
+shall survive termination, including, without limitation, ownership
+provisions, warranty disclaimers, indemnity and limitations of liability.
 
-These terms and conditions are governed by and construed in accordance with the laws of the Province of Québec in Canada and you irrevocably submit to the exclusive jurisdiction of the courts of that Province.
+We may terminate or suspend your account immediately, without prior notice or
+liability, for any reason whatsoever, including without limitation if you
+breach the Terms.
+
+Upon termination, your right to use the Service will immediately cease. If you
+wish to terminate your account, you may simply discontinue using the Service.
+
+All provisions of the Terms which by their nature should survive termination
+shall survive termination, including, without limitation, ownership
+provisions, warranty disclaimers, indemnity and limitations of liability.
+
+Governing Law  
+-------------
+
+These Terms shall be governed and construed in accordance with the laws of
+Quebec, Canada, without regard to its conflict of law provisions.
+
+Our failure to enforce any right or provision of these Terms will not be
+considered a waiver of those rights. If any provision of these Terms is held
+to be invalid or unenforceable by a court, the remaining provisions of these
+Terms will remain in effect. These Terms constitute the entire agreement
+between us regarding our Service, and supersede and replace any prior
+agreements we might have between us regarding the Service.
+
+Changes  
+-------
+
+We reserve the right, at our sole discretion, to modify or replace these Terms
+at any time. If a revision is material we will try to provide at least 30 days
+notice prior to any new terms taking effect. What constitutes a material
+change will be determined at our sole discretion.
+
+By continuing to access or use our Service after those revisions become
+effective, you agree to be bound by the revised terms. If you do not agree to
+the new terms, please stop using the Service.
+
+Contact Us  
+----------
+
+If you have any questions about these Terms, please contact us.
+
+```
+Austin Huang, 0131 Bot Services
+Montréal, Québec, Canada
+austinhuang0131@gmail.com
++1 (289) 799-6618
+```
 
 ## Privacy Policy
 
