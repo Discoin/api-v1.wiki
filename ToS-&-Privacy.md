@@ -4,17 +4,15 @@ Terms of Service ("Terms")
 Last updated: July 24, 2017
 
 Please read these Terms of Service ("Terms", "Terms of Service") carefully
-before using the http://discoin-austinhuang.rhcloud.com website (the
-"Service") operated by Discoin ("us", "we", or "our").
+before using the Discoin service (http://discoin-austinhuang.rhcloud.com website, the
+"Service") operated by 0131 Bot Services ("us", "we", or "our").
 
 Your access to and use of the Service is conditioned on your acceptance of and
 compliance with these Terms. These Terms apply to all visitors, users and
 others who access or use the Service.
 
 By accessing or using the Service you agree to be bound by these Terms. If you
-disagree with any part of the terms then you may not access the Service. This
-Terms of Service is licensed by [TermsFeed Generator](https://termsfeed.com)
-to Discoin.
+disagree with any part of the terms then you may not access the Service.
 
 Accounts  
 --------
@@ -36,11 +34,11 @@ Links To Other Web Sites
 ------------------------
 
 Our Service may contain links to third-party web sites or services that are
-not owned or controlled by Discoin.
+not owned or controlled by 0131 Bot Services.
 
-Discoin has no control over, and assumes no responsibility for, the content,
+0131 Bot Services has no control over, and assumes no responsibility for, the content,
 privacy policies, or practices of any third party web sites or services. You
-further acknowledge and agree that Discoin shall not be responsible or liable,
+further acknowledge and agree that 0131 Bot Services shall not be responsible or liable,
 directly or indirectly, for any damage or loss caused or alleged to be caused
 by or in connection with use of or reliance on any such content, goods or
 services available on or through any such web sites or services.
