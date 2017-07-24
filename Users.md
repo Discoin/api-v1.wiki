@@ -1,5 +1,8 @@
 ## How can I exchange currency?
-Refer to each bot's documentation.
+Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify).
+
+## Why do I need to give out my email?
+To prevent users bypassing daily limits by making multiple accounts, we check if the email address is disposable or not. We do not record your email address.
 
 ## Can I spend Discoins?
 No. Discoin only exists during the transaction process and statistics: As a temporary currency, Discoin can only be converted from one currency to another; as a universal *unit* for calculating currency, it is only used for calculating exchange rates.
