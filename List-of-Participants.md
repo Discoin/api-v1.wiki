@@ -4,9 +4,10 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 
 | Bot Name                                         | Owner            | Support                    |
 |--------------------------------------------------|------------------|----------------------------|
-| Cyclone                                          | Relative#2600    | https://discord.gg/BDgGx5N |
-| [**DiscordTel**](http://discordtel.rtfd.io)      | austinhuang#1076 | https://discord.gg/RN7pxrB |
-| [Maximus](https://github.com/Habchy/Maximus/wiki)| Lucky#7650       | https://discord.gg/VYeFUEU |
+|Cyclone                                           | Relative#2600    | https://discord.gg/BDgGx5N |
+|[**DiscordTel**](http://discordtel.rtfd.io)       | austinhuang#1076 | https://discord.gg/RN7pxrB |
+|[Maximus](https://github.com/Habchy/Maximus/wiki) | Lucky#7650       | https://discord.gg/VYeFUEU |
+|[SmoreBot](http://smore.romtypo.com/smorebot.html)| TJDoesCode#6088  | https://discord.gg/6P6MNAU |
 
 # Future participants
 
