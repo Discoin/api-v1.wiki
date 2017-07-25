@@ -2,7 +2,7 @@
 Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify).
 
 ## Why do I need to give out my email?
-To prevent users bypassing daily limits by making multiple accounts, we check if the email address is disposable or not. We do not record or store your email address. [We have a privacy policy.](https://github.com/austinhuang0131/Discoin/wiki/ToS-&-Privacy#privacy-policy)
+To prevent users bypassing daily limits by making multiple accounts, we check if the email address is disposable or not. We do not record or store your email address. [We have a privacy policy, just in case.](https://github.com/austinhuang0131/Discoin/wiki/ToS-&-Privacy#privacy-policy)
 
 ## Can I spend Discoins?
 No. Discoin only exists during the transaction process and statistics: As a temporary currency, Discoin can only be converted from one currency to another; as a universal *unit* for calculating currency, it is only used for calculating exchange rates.
