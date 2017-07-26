@@ -35,7 +35,7 @@ GET http://discoin-austinhuang.rhcloud.com/transaction/:user/:amount/:to
 * To: Destination currency code
 
 #### Result
-Plain text: Either `Submitted.`, a transaction rejection starting with `[Decline]` or an error starting with `[ERROR]`. You can (and you should) send the full text to the user.
+Plain text: Either an info starting with `Approved.`, a transaction rejection starting with `[Decline]` or an error starting with `[ERROR]`. You can (and you should) send the full text to the user.
 
 ### Receive unprocessed transactions
 ```
