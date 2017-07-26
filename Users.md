@@ -1,5 +1,5 @@
 ## How can I exchange currency?
-Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify). After verification, please refer to the documentation of [the bot you use](https://github.com/austinhuang0131/Discoin/wiki/List-of-Participants).
+Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify). After verification, please refer to [this page](https://github.com/austinhuang0131/Discoin/wiki/List-of-Participants#commands-list) for commands.
 
 ## Why do I need to give out my email?
 To prevent users bypassing daily limits by making multiple accounts, we use your email address to filter some of them out. **We do not record or store your email address**, as indicated in the source code. [We have a privacy policy, just in case.](https://github.com/austinhuang0131/Discoin/wiki/ToS-&-Privacy#privacy-policy)
