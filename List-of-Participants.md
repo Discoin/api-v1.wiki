@@ -21,6 +21,7 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 
 # Commands List
 * `<Curreny> means 3-letter currency codes listed [here](http://discoin-austinhuang.rhcloud.com/rates).
+
 |Bot Name|Command|Note|
 |-|-|-|
 |Cyclone#5751|`cy!$ exchange <Amount> <Currency>`||
