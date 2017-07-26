@@ -1,5 +1,17 @@
 ## How can I exchange currency?
-Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify). After verification, please refer to [this page](https://github.com/austinhuang0131/Discoin/wiki/List-of-Participants#commands-list) for commands.
+Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify). After verification, refer to the table below.
+
+### Commands List
+* `<Currency>` means 3-letter currency codes listed [here](http://discoin-austinhuang.rhcloud.com/rates).
+* For bot invites/supports, click [here](/austinhuang0131/Discoin/wiki/List-of-Participants).
+
+|Bot Name|Command|Note|
+|-|-|-|
+|Cyclone#5751|`cy!$ exchange <Amount> <Currency>`||
+|DiscordTel#0757|`>convert <Amount> <Currency>`||
+|Maximus#3406 |`mx!discoin transfer <Amount> <Currency>`|1. Undocumented 2. Uptime
+|Sandwich Delivery#7724|`;convert <Amount> <Currency>`|Undocumented
+|SmoreBot#0560|`s.convert` or `s.convert <Amount> <Currency>`||
 
 ## Why do I need to give out my email?
 To prevent users bypassing daily limits by making multiple accounts, we use your email address to filter some of them out. **We do not record or store your email address**, as indicated in the source code. [We have a privacy policy, just in case.](https://github.com/austinhuang0131/Discoin/wiki/ToS-&-Privacy#privacy-policy)
