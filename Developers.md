@@ -21,6 +21,9 @@ Let's say a user wants to exchange A bot currency to B bot currency.
 ## API
 API source can be found in this repo.
 
+### Note
+For any request, if you received status code `502` or `503`, the API is offline. It'll be back up in a few minutes but please still notify austinhuang#1076.
+
 ### Start a transaction
 ```
 GET http://discoin-austinhuang.rhcloud.com/transaction/:user/:amount/:to
