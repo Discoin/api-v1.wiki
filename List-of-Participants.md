@@ -15,5 +15,6 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 
 | Bot Name                                    | Owner            | Support                    |
 |---------------------------------------------|------------------|----------------------------|
+| [AradiaBot](http://aradiabot.me)            | Cerulean#7014    | https://discord.gg/uTJfPmN |
 | **Discord Pizza**                           | Cyberium#9972    | https://discord.gg/VYeFUEU |
 | [**DueUtil**](http://dueutil.tech)          | MacDue#4453      | https://discord.gg/n4b94VA |
