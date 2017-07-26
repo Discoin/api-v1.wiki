@@ -18,3 +18,12 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 | [AradiaBot](http://aradiabot.me)            | Cerulean#7014    | https://discord.gg/uTJfPmN |
 | **Discord Pizza**                           | Cyberium#9972    | https://discord.gg/VYeFUEU |
 | [**DueUtil**](http://dueutil.tech)          | MacDue#4453      | https://discord.gg/n4b94VA |
+
+# Commands List
+|Bot Name|Command|Note|
+|-|-|-|
+|Cyclone#5751|`cy!$ exchange <Amount> <Currency Code>`||
+|DiscordTel#0757|`>convert <Amount> <Currency Code>`||
+|Maximus#3406 |`mx!discoin transfer <Amount> <Currency Code>`|1. Undocumented 2. Uptime
+|Sandwich Delivery#7724|`;convert <Amount> <Currency Code>`|Undocumented
+|SmoreBot#0560|`s.convert` or `s.convert <Amount> <Currency Code>`
