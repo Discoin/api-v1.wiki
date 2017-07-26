@@ -20,7 +20,7 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 | [**DueUtil**](http://dueutil.tech)          | MacDue#4453      | https://discord.gg/n4b94VA |
 
 # Commands List
-* `<Curreny> means 3-letter currency codes listed [here](http://discoin-austinhuang.rhcloud.com/rates).
+* `<Currency>` means 3-letter currency codes listed [here](http://discoin-austinhuang.rhcloud.com/rates).
 
 |Bot Name|Command|Note|
 |-|-|-|
