@@ -10,7 +10,7 @@ Before you can exchange currency, you must [verify yourself](http://discoin-aust
 |Cyclone#5751|`cy!$ exchange <Amount> <Currency>`||
 |DiscordTel#0757|`>convert <Amount> <Currency>`||
 |Maximus#3406 |`mx!discoin transfer <Amount> <Currency>`|1. Undocumented 2. Uptime
-|Sandwich Delivery#7724|`;convert <Amount> <Currency>`|Undocumented
+|Sandwich Delivery#7724|`;exchange <Amount> <Currency>`|Undocumented
 |SmoreBot#0560|`s.convert` or `s.convert <Amount> <Currency>`||
 
 ## Why do I need to give out my email?
