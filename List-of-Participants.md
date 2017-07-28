@@ -6,7 +6,7 @@ For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
 |--------------------------------------------------|------------------|----------------------------|
 |Cyclone                                           | Relative#2600    | https://discord.gg/BDgGx5N |
 |[**DiscordTel**](http://discordtel.rtfd.io)       | austinhuang#1076 | https://discord.gg/RN7pxrB |
-|[Maximus](https://github.com/Habchy/Maximus/wiki) | Lucky#7650       | https://discord.gg/VYeFUEU |
+|[Maximus](https://github.com/Habchy/Maximus/wiki) | Lucky#7650       | https://discord.gg/3mwQxpC |
 | **Sandwich Delivery**                            | Fires#1043       | https://discord.gg/eGcjT3V |
 |[SmoreBot](http://smore.romtypo.com/smorebot.html)| TJDoesCode#6088  | https://discord.gg/6P6MNAU |
 
