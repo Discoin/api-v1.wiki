@@ -31,6 +31,7 @@ GET http://discoin-austinhuang.rhcloud.com/transaction/:user/:amount/:to
 
 #### Header
 * Authorization: Your token.
+* Json: Boolean, `true` = return JSON *on success*.
 
 #### Params
 * User: User ID of the user who started the transaction.
@@ -39,6 +40,17 @@ GET http://discoin-austinhuang.rhcloud.com/transaction/:user/:amount/:to
 
 #### Result
 Plain text: Either an info starting with `Approved.`, a transaction rejection starting with `[Decline]` or an error starting with `[ERROR]`. You can (and you should) send the full text to the user.
+
+JSON: Either a JSON object stated below, or a plaintext error stated above.
+
+```json
+{
+  "user": "155784937511976960",
+  "id": "QNJbxRipM4P9lIyRDet1",
+  "limit": 4999,
+  "to": "EGX"
+}
+```
 
 ### Receive unprocessed transactions
 ```
