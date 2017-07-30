@@ -46,9 +46,9 @@ JSON: Either a JSON object stated below, or a plaintext error stated above.
 ```json
 {
   "user": "155784937511976960",
-  "id": "QNJbxRipM4P9lIyRDet1",
-  "limit": 4999,
-  "to": "EGX"
+  "receipt": "QNJbxRipM4P9lIyRDet1",
+  "limitNow": 4999,
+  "currency": "EGX"
 }
 ```
 
