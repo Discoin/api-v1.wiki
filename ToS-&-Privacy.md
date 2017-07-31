@@ -4,7 +4,7 @@ Terms of Service ("Terms")
 Last updated: July 24, 2017
 
 Please read these Terms of Service ("Terms", "Terms of Service") carefully
-before using the Discoin service (http://discoin-austinhuang.rhcloud.com website, the
+before using the Discoin service (http://discoin.disnodeteam.com website, the
 "Service") operated by 0131 Bot Services ("us", "we", or "our").
 
 Your access to and use of the Service is conditioned on your acceptance of and
@@ -125,6 +125,3 @@ We collect the following personal information:
 *   Usage of our service
 
 We are committed to conducting our business in accordance with these principles in order to ensure that the confidentiality of personal information is protected and maintained. 0131 Bot Services may change this privacy policy from time to time at 0131 Bot Services' sole discretion.
-
-### Special Note
-The privacy policy extends ones made by [Red Hat](https://www.redhat.com/en/about/privacy-policy) and [AWS](https://aws.amazon.com/privacy).
