@@ -26,7 +26,7 @@ For any request, if you received status code `502` or `503`, the API is offline.
 
 ### Start a transaction
 ```
-GET http://discoin-austinhuang.rhcloud.com/transaction/:user/:amount/:to
+GET http://discoin.disnodeteam.com/transaction/:user/:amount/:to
 ```
 
 #### Header
@@ -54,7 +54,7 @@ JSON: Either a JSON object stated below, or a plaintext error stated above.
 
 ### Receive unprocessed transactions
 ```
-GET http://discoin-austinhuang.rhcloud.com/transaction
+GET http://discoin.disnodeteam.com/transaction
 ```
 
 #### Header
