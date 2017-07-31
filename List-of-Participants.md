@@ -1,4 +1,4 @@
-For exchange rates, click [here](http://discoin-austinhuang.rhcloud.com/rates).
+For exchange rates, click [here](http://discoin.disnodeteam.com/rates).
 
 # Current participants
 
