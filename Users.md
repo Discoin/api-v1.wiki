@@ -1,8 +1,8 @@
 ## How can I exchange currency?
-Before you can exchange currency, you must [verify yourself](http://discoin-austinhuang.rhcloud.com/verify). After verification, refer to the table below.
+Before you can exchange currency, you must [verify yourself](http://discoin.disnodeteam.com/verify). After verification, refer to the table below.
 
 ### Commands List
-* `<Currency>` means 3-letter currency codes listed [here](http://discoin-austinhuang.rhcloud.com/rates).
+* `<Currency>` means 3-letter currency codes listed [here](http://discoin.disnodeteam.com/rates).
 * For bot invites/supports, click [here](/austinhuang0131/Discoin/wiki/List-of-Participants).
 
 |Bot Name|Command|Note|
@@ -20,7 +20,7 @@ To prevent users bypassing daily limits by making multiple accounts, we use your
 No. Discoin only exists during the transaction process and statistics: As a temporary currency, Discoin can only be converted from one currency to another; as a universal *unit* for calculating currency, it is only used for calculating exchange rates.
 
 ## Can I have a transaction record?
-[Yes.](http://discoin-austinhuang.rhcloud.com/record) You can view all transactions made through Discoin in the current calendar month. For transaction records before the current month (We clean up the storage and upload old transaction records to Pastebin), contact austinhuang#1076.
+[Yes.](http://discoin.disnodeteam.com/record) You can view all transactions made through Discoin in the current calendar month. For transaction records before the current month (We clean up the storage and upload old transaction records to Pastebin), contact austinhuang#1076.
 
 ## Why are there transaction limits?
 While some bots have interesting features, they are vulnerable once the "challenge" in it has disappeared: For example, if you are playing RPG on a bot, one of your goals would be earning money to improve yourself. Discoin is supposed to be a tool helping you to reach that goal, not *a hack reaching the goal directly for you*. Without transaction limit, you will lose the power to continuing playing RPG on the bot.
@@ -37,6 +37,6 @@ It's how much all users can exchange from any other currency to a specific curre
 We decline the transaction by sending a `[Declined]` message back to the bot.
 
 ## I did not receive my payment!
-1. Check [the Transaction Record](http://discoin-austinhuang.rhcloud.com/record). If it says "Unprocessed" on "Reception Date", the receiving bot hasn't pick up its unprocessed transactions yet - By standard, bots should pick up its transactions on a 5-minute interval - so just wait patiently.
+1. Check [the Transaction Record](http://discoin.disnodeteam.com/record). If it says "Unprocessed" on "Reception Date", the receiving bot hasn't pick up its unprocessed transactions yet - By standard, bots should pick up its transactions on a 5-minute interval - so just wait patiently.
 2. If it has been more than 5 minutes and the status remains "Unprocessed", contact the developer(s) of the receiving bot. Alternatively, type other commands of the bot to ensure it is working properly.
 3. If a timestamp is present on "Reception Date", please go to [our support server](https://discord.gg/t9kUMsv) and submit a dispute.
