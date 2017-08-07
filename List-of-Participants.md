@@ -6,6 +6,7 @@ For exchange rates, click [here](http://discoin.disnodeteam.com/rates).
 |--------------------------------------------------|------------------|----------------------------|
 |Cyclone                                           | Relative#2600    | https://discord.gg/BDgGx5N |
 |[**DiscordTel**](http://discordtel.rtfd.io)       | austinhuang#1076 | https://discord.gg/RN7pxrB |
+|[**DueUtil**](http://dueutil.tech)                | MacDue#4453      | https://discord.gg/n4b94VA |
 |[Maximus](https://github.com/Habchy/Maximus/wiki) | Lucky#7650       | https://discord.gg/3mwQxpC |
 | **Sandwich Delivery**                            | Fires#1043       | https://discord.gg/eGcjT3V |
 |[SmoreBot](http://smore.romtypo.com/smorebot.html)| TJDoesCode#6088  | https://discord.gg/6P6MNAU |
@@ -17,4 +18,3 @@ For exchange rates, click [here](http://discoin.disnodeteam.com/rates).
 |---------------------------------------------|------------------|----------------------------|
 | [AradiaBot](http://aradiabot.me)            | Cerulean#7014    | https://discord.gg/uTJfPmN |
 | **Discord Pizza**                           | Cyberium#9972    | https://discord.gg/VYeFUEU |
-| [**DueUtil**](http://dueutil.tech)          | MacDue#4453      | https://discord.gg/n4b94VA |
