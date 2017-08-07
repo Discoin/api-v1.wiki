@@ -3,6 +3,7 @@ Before you can exchange currency, you must [verify yourself](http://discoin.disn
 
 ### Commands List
 * `<Currency>` means 3-letter currency codes listed [here](http://discoin.disnodeteam.com/rates).
+* Currency exchange rates are listed [here](http://discoin.disnodeteam.com/rates).
 * For bot invites/supports, click [here](/austinhuang0131/Discoin/wiki/List-of-Participants).
 
 |Bot Name|Command|Note|
