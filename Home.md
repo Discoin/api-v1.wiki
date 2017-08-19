@@ -1,6 +1,3 @@
-Welcome to the Discoin wiki! Please navigate yourself by using the right sidebar.
+# DEPRECATED!
 
-## Quick Link
-* [How to exchange](/austinhuang0131/Discoin/wiki/Users#how-can-i-exchange-currency)
-* [Transaction Record](http://discoin.disnodeteam.com/record)
-* [Exchange Rates](http://discoin.disnodeteam.com/rates)
+Use http://discoin.gitbooks.io/docs.
